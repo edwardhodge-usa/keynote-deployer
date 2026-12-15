@@ -2,5 +2,6 @@
 // Copy this file to Sparkle.xcconfig and fill in your values
 // Sparkle.xcconfig is gitignored — never commit real keys
 
-SPARKLE_FEED_URL = https://github.com/YOUR-ORG/YOUR-REPO/releases/latest/download/appcast.xml
+// In an xcconfig, // starts a comment, so write the address as https:/$()/host
+SPARKLE_FEED_URL = https:/$()/github.com/YOUR-ORG/YOUR-REPO/releases/latest/download/appcast.xml
 SPARKLE_ED_KEY = YOUR_ED25519_PUBLIC_KEY_HERE
