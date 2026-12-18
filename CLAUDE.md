@@ -43,7 +43,7 @@ Release with `/notarize`.
 - Re-sign Sparkle's nested binaries explicitly, inside out, with `--options runtime --timestamp`: XPCServices, Updater.app, Autoupdate, `Versions/B/Sparkle`, the framework, the app. Never send codesign errors to `/dev/null`. Check that `Autoupdate` shows the team id and a timestamp.
 - Sparkle's key and feed URL live in gitignored `Sparkle.xcconfig`. `//` starts a comment there, so write `https:/$()/…`.
 
-STOP and report blockers. Never work around them silently.
+Work through ordinary obstacles (errors, timeouts, a failing tool). Stop and report a real blocker, and never work around one silently.
 
 ## Memory
 Append dated lessons to the vault note, then run `~/.cortex/venv/bin/python3 ~/.cortex/sync.py`.
